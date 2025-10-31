@@ -16,9 +16,14 @@ const buttonElem = document.getElementById("toggle");
 const fraseElem = document.getElementById("frase");
 
 let isOn = false
+console.log(isOn);
 
 buttonElem.addEventListener("click", function() {
- if (isOn) {
+
+console.log(buttonElem);
+
+
+    if (isOn) {
     lampElem.src = "img/yellow_lamp.png";
     fraseElem.textContent = "Sei una luce!";
     buttonElem.textContent = "Spegni";
@@ -29,4 +34,7 @@ buttonElem.addEventListener("click", function() {
     buttonElem.textContent = "Accendi";
     isOn = true;
  }
+console.log(lampElem.src);
+console.log(fraseElem.textContent);
+
  });
